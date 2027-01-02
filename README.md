@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/humayunattar/leet_code/tree/master/0002-add-two-numbers) |
+| [0013-roman-to-integer](https://github.com/humayunattar/leet_code/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/humayunattar/leet_code/tree/master/0070-climbing-stairs) |
 ## Recursion
 |  |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/humayunattar/leet_code/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/humayunattar/leet_code/tree/master/0013-roman-to-integer) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -30,4 +32,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/humayunattar/leet_code/tree/master/0070-climbing-stairs) |
+## String
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/humayunattar/leet_code/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
